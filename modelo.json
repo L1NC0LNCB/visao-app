@@ -1,0 +1,10 @@
+{
+ "titulo": "Fruta boa ou estragada",
+ "tarefa": "classificar",
+ "classes": [
+  "boa",
+  "estragada"
+ ],
+ "tamanho": 224,
+ "limiar": 0.5
+}
